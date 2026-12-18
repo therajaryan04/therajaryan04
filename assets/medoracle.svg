@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-label="Featured project: MedOracle, a confidence-aware multi-agent Graph-RAG system for clinical decision support">
+  <style>
+    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+    .sweep{stroke-dasharray:90 1400;animation:sweep 4s linear infinite}
+    @keyframes sweep{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+    .flow{stroke-dasharray:6 14;animation:flow 1.2s linear infinite}
+    @keyframes flow{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
+    .live{animation:blink 1.4s ease-in-out infinite}
+    @keyframes blink{50%{opacity:.25}}
+    .node{animation:pop .7s cubic-bezier(.2,.9,.3,1.3) both;transform-box:fill-box;transform-origin:center}
+    @keyframes pop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+    .glow{animation:glow 2.6s ease-in-out infinite}
+    @keyframes glow{50%{stroke-opacity:.25}}
+    .orb{animation:drift 11s ease-in-out infinite}
+    @keyframes drift{50%{transform:translate(-40px,30px)}}
+    .chip text{font-size:15px;font-weight:600}
+  </style>
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="hl" x1="400" y1="0" x2="1196" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".7"/><stop offset=".6" stop-color="#06B6D4" stop-opacity=".35"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1330"/><stop offset=".6" stop-color="#0B1020"/><stop offset="1" stop-color="#0A1B2C"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".5" stop-color="#232B55"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <linearGradient id="title" x1="40" y1="0" x2="330" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop offset="0" stop-color="#C4B5FD"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#F472B6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;290 0;0 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="orb"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".35"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb2"><stop offset="0" stop-color="#06B6D4" stop-opacity=".25"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity=".06"/></pattern>
+    <clipPath id="clip"><rect x="2" y="76" width="1196" height="490" rx="22"/></clipPath>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#6D28D9" flood-opacity=".28"/></filter>
+  </defs>
+
+  <!-- section heading -->
+  <text x="4" y="40" class="m" font-size="20" font-weight="700" fill="#8B5CF6">03</text>
+  <text x="34" y="40" class="m" font-size="20" fill="#06B6D4">/</text>
+  <text x="58" y="42" class="s" font-size="31" font-weight="800" fill="url(#hg)">Featured Projects</text>
+  <line x1="400" y1="31" x2="1196" y2="31" stroke="url(#hl)" stroke-width="2"/>
+  <line class="sweep" x1="400" y1="31" x2="1196" y2="31" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- card -->
+  <g filter="url(#sh)"><rect x="2" y="76" width="1196" height="490" rx="22" fill="url(#bg)"/></g>
+  <g clip-path="url(#clip)">
+    <rect x="2" y="76" width="1196" height="490" fill="url(#dots)"/>
+    <circle class="orb" cx="1000" cy="200" r="300" fill="url(#orb)"/>
+    <circle class="orb" cx="200" cy="560" r="260" fill="url(#orb2)" style="animation-direction:reverse"/>
+  </g>
+  <rect x="2" y="76" width="1196" height="490" rx="22" fill="none" stroke="url(#frame)" stroke-width="1.5" stroke-opacity=".8"/>
+
+  <!-- left column -->
+  <g class="s">
+    <rect x="40" y="104" width="340" height="34" rx="17" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".5"/>
+    <circle class="live" cx="60" cy="121" r="5" fill="#FBBF24"/>
+    <text x="74" y="126.5" font-size="13.5" font-weight="700" fill="#FCD34D" letter-spacing=".6">IN PROGRESS  ·  AUG 2026 – PRESENT</text>
+    <text x="38" y="200" font-size="52" font-weight="800" letter-spacing="-1" fill="url(#title)">MedOracle</text>
+    <text x="40" y="238" font-size="20" fill="#94A3B8">Confidence-aware multi-agent Graph-RAG</text>
+    <text x="40" y="264" font-size="20" fill="#94A3B8">for clinical decision support</text>
+    <g font-size="17.5" fill="#CBD5E1">
+      <rect x="40" y="304" width="12" height="12" rx="3" fill="#8B5CF6"/>
+      <text x="64" y="315">LangGraph orchestrates guideline, evidence &amp; drug-safety agents</text>
+      <rect x="40" y="338" width="12" height="12" rx="3" fill="#22D3EE"/>
+      <text x="64" y="349">Hybrid retrieval: pgvector semantic search + Neo4j graph</text>
+      <rect x="40" y="372" width="12" height="12" rx="3" fill="#F472B6"/>
+      <text x="64" y="383">Cited, confidence-scored answers; abstains when unsure</text>
+      <rect x="40" y="406" width="12" height="12" rx="3" fill="#34D399"/>
+      <text x="64" y="417">FastAPI + React/TypeScript, containerised with Docker</text>
+    </g>
+    <g class="chip" text-anchor="middle">
+      <rect x="40" y="466" width="78" height="34" rx="10" fill="#3776AB" fill-opacity=".22" stroke="#3776AB"/><text x="79" y="488" fill="#93C5FD">Python</text>
+      <rect x="128" y="466" width="86" height="34" rx="10" fill="#009688" fill-opacity=".22" stroke="#14B8A6"/><text x="171" y="488" fill="#5EEAD4">FastAPI</text>
+      <rect x="224" y="466" width="104" height="34" rx="10" fill="#8B5CF6" fill-opacity=".2" stroke="#8B5CF6"/><text x="276" y="488" fill="#C4B5FD">LangGraph</text>
+      <rect x="338" y="466" width="70" height="34" rx="10" fill="#0EA5E9" fill-opacity=".18" stroke="#0EA5E9"/><text x="373" y="488" fill="#7DD3FC">Neo4j</text>
+      <rect x="418" y="466" width="96" height="34" rx="10" fill="#F472B6" fill-opacity=".16" stroke="#F472B6"/><text x="466" y="488" fill="#F9A8D4">pgvector</text>
+      <rect x="524" y="466" width="70" height="34" rx="10" fill="#22D3EE" fill-opacity=".14" stroke="#22D3EE"/><text x="559" y="488" fill="#67E8F9">React</text>
+      <rect x="604" y="466" width="80" height="34" rx="10" fill="#2496ED" fill-opacity=".2" stroke="#2496ED"/><text x="644" y="488" fill="#93C5FD">Docker</text>
+    </g>
+    <text x="40" y="538" class="m" font-size="13" fill="#64748B">// multi-agent · graph retrieval · evidence-grounded</text>
+  </g>
+
+  <!-- right column: architecture -->
+  <g fill="none" stroke="#3B4470" stroke-width="2">
+    <path d="M945 148V186"/>
+    <path d="M945 230C945 252 790 248 790 270M945 230V270M945 230C945 252 1100 248 1100 270"/>
+    <path d="M790 314C790 336 945 332 945 354M945 314V354M1100 314C1100 336 945 332 945 354"/>
+    <path d="M945 398V438"/>
+  </g>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <path class="flow" d="M945 148V186" stroke="#A78BFA"/>
+    <path class="flow" d="M945 230C945 252 790 248 790 270" stroke="#22D3EE"/>
+    <path class="flow" d="M945 230V270" stroke="#22D3EE"/>
+    <path class="flow" d="M945 230C945 252 1100 248 1100 270" stroke="#22D3EE"/>
+    <path class="flow" d="M790 314C790 336 945 332 945 354" stroke="#F472B6"/>
+    <path class="flow" d="M945 314V354" stroke="#F472B6"/>
+    <path class="flow" d="M1100 314C1100 336 945 332 945 354" stroke="#F472B6"/>
+    <path class="flow" d="M945 398V438" stroke="#34D399"/>
+  </g>
+  <g class="s" font-size="15.5" font-weight="600" text-anchor="middle">
+    <g class="node"><rect x="830" y="104" width="230" height="44" rx="12" fill="#0B1020" stroke="#94A3B8" stroke-opacity=".7" stroke-width="1.5"/><text x="945" y="131" fill="#E2E8F0">Clinician question</text></g>
+    <g class="node" style="animation-delay:.2s"><rect x="810" y="186" width="270" height="44" rx="12" fill="#1A1440" stroke="#8B5CF6" stroke-width="2"/><rect class="glow" x="804" y="180" width="282" height="56" rx="16" fill="none" stroke="#8B5CF6" stroke-opacity=".6" stroke-width="1.5"/><text x="945" y="213" fill="#DDD6FE">LangGraph orchestrator</text></g>
+    <g class="node" style="animation-delay:.4s"><rect x="720" y="270" width="140" height="44" rx="12" fill="#0B1E2E" stroke="#22D3EE" stroke-width="1.5"/><text x="790" y="297" fill="#A5F3FC">Guidelines</text></g>
+    <g class="node" style="animation-delay:.5s"><rect x="875" y="270" width="140" height="44" rx="12" fill="#0B1E2E" stroke="#22D3EE" stroke-width="1.5"/><text x="945" y="297" fill="#A5F3FC">Evidence</text></g>
+    <g class="node" style="animation-delay:.6s"><rect x="1030" y="270" width="140" height="44" rx="12" fill="#0B1E2E" stroke="#22D3EE" stroke-width="1.5"/><text x="1100" y="297" fill="#A5F3FC">Drug safety</text></g>
+    <g class="node" style="animation-delay:.8s"><rect x="790" y="354" width="310" height="44" rx="12" fill="#2A1030" stroke="#F472B6" stroke-width="1.5"/><text x="945" y="381" fill="#FBCFE8">Graph-RAG · pgvector + Neo4j</text></g>
+    <g class="node" style="animation-delay:1s"><rect x="800" y="438" width="290" height="44" rx="12" fill="#0B2A22" stroke="#34D399" stroke-width="1.5"/><path d="M822 460l6 6 12-13" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="955" y="465" fill="#A7F3D0">Cited answer + confidence</text></g>
+  </g>
+  <text x="945" y="516" class="m" font-size="13" fill="#64748B" text-anchor="middle">low confidence → defer to human clinical review</text>
+</svg>
