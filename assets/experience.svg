@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Experience: IBM, Cravita Technologies, Society for Environment and Sustainable Development">
+  <style>
+    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+    .sweep{stroke-dasharray:90 1400;animation:sweep 4s linear infinite}
+    @keyframes sweep{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+    @keyframes ring{from{transform:scale(.5);opacity:.7}to{transform:scale(2.2);opacity:0}}
+    .in{animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes in{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
+    .live{animation:blink 1.6s ease-in-out infinite}
+    @keyframes blink{50%{opacity:.3}}
+    .b{font-weight:700;fill:#F1F5F9}
+  </style>
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="hl" x1="285" y1="0" x2="1196" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".7"/><stop offset=".6" stop-color="#06B6D4" stop-opacity=".35"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></linearGradient>
+    <linearGradient id="tl" x1="0" y1="100" x2="0" y2="610" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121838"/><stop offset="1" stop-color="#0C1126"/></linearGradient>
+    <linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <linearGradient id="t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+    <linearGradient id="t3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <filter id="sh" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#6D28D9" flood-opacity=".22"/></filter>
+  </defs>
+
+  <!-- section heading -->
+  <text x="4" y="40" class="m" font-size="20" font-weight="700" fill="#8B5CF6">02</text>
+  <text x="34" y="40" class="m" font-size="20" fill="#06B6D4">/</text>
+  <text x="58" y="42" class="s" font-size="31" font-weight="800" fill="url(#hg)">Experience</text>
+  <line x1="285" y1="31" x2="1196" y2="31" stroke="url(#hl)" stroke-width="2"/>
+  <line class="sweep" x1="285" y1="31" x2="1196" y2="31" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- timeline rail -->
+  <line x1="36" y1="110" x2="36" y2="600" stroke="url(#tl)" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+  <circle cx="36" cy="110" r="5" fill="#FFFFFF">
+    <animate attributeName="cy" values="110;600" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ===== IBM ===== -->
+  <g class="in">
+    <circle class="ring" cx="36" cy="124" r="11" fill="#8B5CF6"/>
+    <circle cx="36" cy="124" r="9" fill="#0B1020" stroke="#A78BFA" stroke-width="4"/>
+    <g filter="url(#sh)"><rect x="76" y="84" width="1120" height="166" rx="18" fill="url(#card)"/></g>
+    <rect x="76" y="84" width="1120" height="166" rx="18" fill="none" stroke="#8B5CF6" stroke-opacity=".45"/>
+    <rect x="100" y="108" width="76" height="76" rx="18" fill="url(#t1)"/>
+    <text x="138" y="154" class="s" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">IBM</text>
+    <text x="200" y="136" class="s" font-size="25" font-weight="700" fill="#F1F5F9">Project Intern</text>
+    <rect x="392" y="113" width="94" height="28" rx="14" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".5"/>
+    <circle class="live" cx="408" cy="127" r="4.5" fill="#34D399"/>
+    <text x="420" y="132" class="s" font-size="13" font-weight="700" fill="#6EE7B7" letter-spacing="1">LATEST</text>
+    <text x="200" y="166" class="s" font-size="18" fill="#22D3EE">IBM  ·  SmartCom AI (retail analytics &amp; forecasting)</text>
+    <rect x="1008" y="110" width="164" height="34" rx="17" fill="#8B5CF6" fill-opacity=".15" stroke="#8B5CF6" stroke-opacity=".5"/>
+    <text x="1090" y="132" class="s" font-size="15" font-weight="600" fill="#C4B5FD" text-anchor="middle">Jun – Jul 2026</text>
+    <g class="s" font-size="18" fill="#CBD5E1">
+      <path d="M204 196l5-5 5 5-5 5z" fill="#A78BFA"/>
+      <text x="224" y="202">Built backend services and REST APIs with Java, Spring Boot and a PostgreSQL data model</text>
+      <path d="M204 224l5-5 5 5-5 5z" fill="#A78BFA"/>
+      <text x="224" y="230">Applied Python and machine learning to retail sales data for the forecasting module</text>
+    </g>
+  </g>
+
+  <!-- ===== Cravita ===== -->
+  <g class="in" style="animation-delay:.25s">
+    <circle class="ring" cx="36" cy="310" r="11" fill="#22D3EE" style="animation-delay:-.8s"/>
+    <circle cx="36" cy="310" r="9" fill="#0B1020" stroke="#22D3EE" stroke-width="4"/>
+    <g filter="url(#sh)"><rect x="76" y="270" width="1120" height="166" rx="18" fill="url(#card)"/></g>
+    <rect x="76" y="270" width="1120" height="166" rx="18" fill="none" stroke="#232B55" stroke-width="1.5"/>
+    <rect x="100" y="294" width="76" height="76" rx="18" fill="url(#t2)"/>
+    <text x="138" y="340" class="s" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">CT</text>
+    <text x="200" y="322" class="s" font-size="25" font-weight="700" fill="#F1F5F9">Software Intern</text>
+    <text x="200" y="352" class="s" font-size="18" fill="#22D3EE">Cravita Technologies India Pvt. Ltd.  ·  Pune</text>
+    <rect x="1008" y="296" width="164" height="34" rx="17" fill="#22D3EE" fill-opacity=".1" stroke="#22D3EE" stroke-opacity=".45"/>
+    <text x="1090" y="318" class="s" font-size="15" font-weight="600" fill="#67E8F9" text-anchor="middle">Jun – Jul 2024</text>
+    <g class="s" font-size="18" fill="#CBD5E1">
+      <path d="M204 382l5-5 5 5-5 5z" fill="#22D3EE"/>
+      <text x="224" y="388">Resolved <tspan class="b">20+</tspan> software defects; root-cause fixes cut critical incident reports by <tspan class="b">18%</tspan></text>
+      <path d="M204 410l5-5 5 5-5 5z" fill="#22D3EE"/>
+      <text x="224" y="416">Built responsive web interfaces and hosted sites with a cross-functional team of <tspan class="b">5+</tspan> developers</text>
+    </g>
+  </g>
+
+  <!-- ===== SESD ===== -->
+  <g class="in" style="animation-delay:.5s">
+    <circle class="ring" cx="36" cy="496" r="11" fill="#34D399" style="animation-delay:-1.6s"/>
+    <circle cx="36" cy="496" r="9" fill="#0B1020" stroke="#34D399" stroke-width="4"/>
+    <g filter="url(#sh)"><rect x="76" y="456" width="1120" height="166" rx="18" fill="url(#card)"/></g>
+    <rect x="76" y="456" width="1120" height="166" rx="18" fill="none" stroke="#232B55" stroke-width="1.5"/>
+    <rect x="100" y="480" width="76" height="76" rx="18" fill="url(#t3)"/>
+    <text x="138" y="526" class="s" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">SE</text>
+    <text x="200" y="508" class="s" font-size="25" font-weight="700" fill="#F1F5F9">Intern</text>
+    <text x="200" y="538" class="s" font-size="18" fill="#22D3EE">Society for Environment and Sustainable Development  ·  New Delhi</text>
+    <rect x="1008" y="482" width="164" height="34" rx="17" fill="#34D399" fill-opacity=".1" stroke="#34D399" stroke-opacity=".45"/>
+    <text x="1090" y="504" class="s" font-size="15" font-weight="600" fill="#6EE7B7" text-anchor="middle">Jun – Jul 2023</text>
+    <g class="s" font-size="18" fill="#CBD5E1">
+      <path d="M204 568l5-5 5 5-5 5z" fill="#34D399"/>
+      <text x="224" y="574">Researched environmental policies and sustainability frameworks across <tspan class="b">15+</tspan> case studies</text>
+      <path d="M204 596l5-5 5 5-5 5z" fill="#34D399"/>
+      <text x="224" y="602">Analysed project data and prepared reports for NGO outreach and community programmes</text>
+    </g>
+  </g>
+</svg>
