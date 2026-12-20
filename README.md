@@ -1,91 +1,131 @@
-<h1 align="center">Hi 👋, I'm Raj Aryan</h1> <h3 align="center"> 📊 Data Science Undergrad | Machine Learning & Analytics | Full-Stack Developer (Java · Spring Boot · Python) </h3> <p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=850&lines=Turning+Data+into+Decisions;Machine+Learning+%7C+NLP+%7C+Forecasting;Spring+Boot+%2B+FastAPI+%2B+PostgreSQL;Building+AI-Powered+Full-Stack+Products" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=therajaryan&label=Profile%20Views&color=blueviolet&style=for-the-badge" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/raj-aryan-2227a6293"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="mailto:raj.aryan.6944@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://github.com/therajaryan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a> <img src="https://img.shields.io/badge/Open_To-Internships_%26_Full--Time_Roles-orange?style=for-the-badge"/> </p>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00BFFF&height=90&section=header"/>
-🚀 About Me <img src="https://media.giphy.com/media/uhQuegHFqkVYuFMXMQ/giphy.gif" width="30">
-🎓 B.Tech CSE (Hons – Data Science) at University of Petroleum and Energy Studies (UPES), Dehradun · 2023 – 2027
+<!--
+  Profile README for Raj Aryan (therajaryan04)
+  Artwork: ./assets/*.svg (animated, hand-built)  ·  Snake: .github/workflows/snake.yml (refreshes daily)
+-->
 
-💡 I build data-driven, AI-powered applications, from cleaning datasets and training ML models to shipping them behind production-style REST APIs
+<div align="center">
 
-🧠 Comfortable across the stack: ML/NLP in Python, backend in Java/Spring Boot & FastAPI, PostgreSQL data modelling, and React frontends
+<img src="./assets/header.svg" width="100%" alt="Raj Aryan: GenAI, Machine Learning and Full-Stack developer"/>
 
-🤝 I like translating business requirements into working technical solutions and collaborating with cross-functional teams
+<a href="https://github.com/therajaryan04"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=Building+multi-agent+Graph-RAG+systems;Generative+AI+%C2%B7+RAG+%C2%B7+LLM+Agents;Machine+Learning+%26+Data+Analytics;Java+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+React;Microsoft+Certified%3A+Azure+DP-300" alt="Typing animation"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-💼 Experience <img src="https://media.giphy.com/media/l0MYEqEzwMWFCg8rm/giphy.gif" width="30">
-🖥️ Software Intern · Cravita Technologies India Pvt. Ltd., Pune
-Jun – Jul 2024
+<p>
+  <a href="https://www.linkedin.com/in/raj-aryan-2227a6293"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn"/></a>
+  <a href="mailto:raj.aryan.6944@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-06B6D4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1020" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Azure-DP--300_Certified-0EA5E9?style=for-the-badge&labelColor=0B1020" alt="Microsoft Certified: Azure DP-300"/>
+  <img src="https://komarev.com/ghpvc/?username=therajaryan04&label=Profile%20Views&color=EC4899&style=for-the-badge" alt="Profile views"/>
+</p>
 
-Worked with a cross-functional team of 5+ developers on the design, development and testing of web applications
-Debugged and resolved 20+ software defects, improving application stability and performance
-Analysed and fixed production incidents, contributing to an 18% reduction in critical incident reports
-🌱 Intern · Society for Environment and Sustainable Development, New Delhi
-Jun – Jul 2023
+<sub>
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#experience">Experience</a> &nbsp;·&nbsp;
+  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#certs">Certifications</a> &nbsp;·&nbsp;
+  <a href="#stats">GitHub Stats</a> &nbsp;·&nbsp;
+  <a href="#connect">Connect</a>
+</sub>
 
-Researched environmental policies and sustainability initiatives across 15+ case studies
-Collected and analysed data for sustainability and awareness projects; prepared reports for NGO outreach programs
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-💻 Featured Projects
-🛒 SmartCom AI: AI-Powered Retail Analytics & Forecasting Platform <img src="https://img.shields.io/badge/Status-In_Progress-success?style=flat-square">
-<!-- Add the repo link here: <a href="https://github.com/therajaryan/REPO_NAME">🔗 Repository</a> -->
-A retail analytics platform that turns transactional data into reporting, insights and ML-powered sales forecasts.
+</div>
 
-📦 Structures and analyses transactional data across 6+ business modules (Products, Customers, Sales, …)
-🤖 Sales-forecasting module powered by ML models trained on cleaned, feature-engineered Kaggle retail datasets
-🗄️ Normalized PostgreSQL schema with foreign-key relationships, exposed through secure REST APIs (JWT auth)
-🧩 Modular architecture built for upcoming recommendation systems and dynamic pricing
-<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/> </p>
-🎯 AI-Based Internship Recommendation & Resume Analytics System <img src="https://img.shields.io/badge/NLP-Completed-blue?style=flat-square">
-<!-- Add the repo link here: <a href="https://github.com/therajaryan/REPO_NAME">🔗 Repository</a> -->
-Matches candidates to internships using semantic similarity, then helps them close their skill gaps.
+<br/>
 
-📄 Analysed 500+ resumes and recommended internships using Word2Vec embeddings + cosine similarity
-🔍 Skill-gap detection: compares resume content against job requirements and suggests learning videos
-✅ End-to-end flow: candidates apply to matched internships directly on the platform
-⚙️ Spring Boot backend + FastAPI NLP microservice, with PostgreSQL storage and AWS S3 for files
-<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Word2Vec-NLP-FF6F00?style=flat-square"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/> </p>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-⚙️ Tech Stack <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="30">
-Programming Languages
-<p> <img src="https://skillicons.dev/icons?i=python,java,c" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" height="48"/> </p>
-Data Science, ML & Analytics
-<p> <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/> <img src="https://img.shields.io/badge/NLP_(Word2Vec)-8A2BE2?style=for-the-badge"/> <img src="https://img.shields.io/badge/Predictive_Analytics-blue?style=for-the-badge"/> <img src="https://img.shields.io/badge/EDA-success?style=for-the-badge"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/> </p>
-Backend & Web Development
-<p> <img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,react,js,html,css" /> </p>
-Databases
-<p> <img src="https://skillicons.dev/icons?i=postgres,mysql" /> </p>
-Cloud & Developer Tools
-<p> <img src="https://skillicons.dev/icons?i=aws,git,github,vscode" /> </p>
-Core CS
-Data Structures & Algorithms · OOP · DBMS · Operating Systems · Machine Learning · Predictive Analytics
+<a name="about"></a>
+<img src="./assets/about.svg" width="100%" alt="About me: B.Tech CSE (Hons. Data Science) at UPES, focused on Generative AI, RAG, LLM agents, ML and analytics"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-🌱 Currently Learning & Exploring <img src="https://media.giphy.com/media/fwbZnTftCXVocKzfxR/giphy.gif" width="28">
-📌 Time-series forecasting & recommendation systems (for SmartCom AI)
+> Computer Science undergraduate (B.Tech, Hons. in Data Science) at **UPES, Dehradun** with hands-on experience in **Generative AI, machine learning, data analytics and full-stack development**. I work across Python, Java and SQL, building RAG pipelines, multi-agent LLM workflows and Spring Boot / FastAPI services on PostgreSQL. Always keen to pick up new technologies and solve harder problems.
 
-📌 Advanced NLP & semantic search
+<br/>
 
-📌 Scalable backend design with Spring Boot & microservices
+<a name="experience"></a>
+<img src="./assets/experience.svg" width="100%" alt="Experience timeline: IBM, Cravita Technologies, Society for Environment and Sustainable Development"/>
 
-📌 Data visualization & business-intelligence dashboards
+<details>
+<summary><b>📂 Full experience details</b></summary>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-👯 Open To Collaborate On <img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" width="28">
-🔹 Data Science & Analytics Projects 🔹 Machine Learning / NLP Applications 🔹 Full-Stack Apps with Spring Boot / FastAPI + React 🔹 Recommendation & Forecasting Systems
+**Project Intern · IBM** &nbsp;<sub>Jun – Jul 2026</sub>
+- Worked on SmartCom AI, an AI-powered retail analytics and forecasting platform
+- Developed backend services and REST APIs with Java and Spring Boot, backed by a PostgreSQL data model
+- Applied Python and machine learning to retail sales data for the platform's forecasting module
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-📊 GitHub Analytics <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="28">
-<p align="center"> <img width="48%" src="https://github-readme-stats.vercel.app/api?username=therajaryan&show_icons=true&theme=tokyonight&hide_border=true" /> <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=therajaryan&layout=compact&theme=tokyonight&hide_border=true" /> </p> <p align="center"> <img width="70%" src="https://streak-stats.demolab.com/?user=therajaryan&theme=tokyonight&hide_border=true" /> </p>
-📈 Contribution Graph
-<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=therajaryan&theme=tokyo-night&hide_border=true"/> </p>
-📫 Connect With Me <img src="https://media.giphy.com/media/IauL6LvGNlT3ffhcqq/giphy.gif" width="28">
-📧 Email → raj.aryan.6944@gmail.com
+**Software Intern · Cravita Technologies India Pvt. Ltd., Pune** &nbsp;<sub>Jun – Jul 2024</sub>
+- Collaborated with a cross-functional team of 5+ developers on the design, development and testing of web applications
+- Assisted in website development and hosting, building responsive and user-friendly interfaces
+- Debugged and resolved 20+ software defects, improving application stability and performance
+- Performed root-cause analysis and targeted fixes for production incidents, contributing to an 18% reduction in critical incident reports within three months
+- Gained exposure to mobile application development concepts and application workflows
 
-💻 GitHub → github.com/therajaryan
+**Intern · Society for Environment and Sustainable Development, New Delhi** &nbsp;<sub>Jun – Jul 2023</sub>
+- Researched environmental policies, sustainability frameworks and social impact programmes across 15+ case studies
+- Collected and analysed data supporting environmental awareness and sustainable development projects
+- Prepared reports and presentations for NGO outreach and community engagement programmes
 
-🔗 LinkedIn → linkedin.com/in/raj-aryan-2227a6293
+</details>
 
-🎯 Career Goal
-To work as a Data Scientist / ML Engineer building intelligent, data-driven products, combining machine learning, analytics and solid backend engineering to solve real business problems.
+<br/>
+
+<a name="projects"></a>
+<img src="./assets/medoracle.svg" width="100%" alt="MedOracle: confidence-aware multi-agent Graph-RAG for clinical decision support"/>
 
 <p align="center">
-⚡ Analyse • Build • Ship • Improve
-</p> <p align="center"> <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"> </p> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:6A5ACD&height=100&section=footer"/>
+  <a href="https://github.com/therajaryan04/SmartCom-AI-FullStack"><img src="./assets/smartcom.svg" width="49%" alt="SmartCom AI: AI-powered retail analytics and forecasting platform"/></a>
+  <img src="./assets/internship.svg" width="49%" alt="AI-Based Internship Recommendation and Resume Analytics System"/>
+</p>
+
+<p align="center">
+  <sub>🧩 Also on GitHub: <a href="https://github.com/therajaryan04/LeetCode-Solutions"><b>LeetCode-Solutions</b></a> · DSA practice in Java, organised by topic (Arrays, DP, Backtracking, Strings, DFS…)</sub>
+</p>
+
+<br/>
+
+<a name="stack"></a>
+<img src="./assets/skills.svg" width="100%" alt="Tech stack: Python, Java, SQL, C, JavaScript, RAG, Graph-RAG, LangGraph, multi-agent systems, Ollama, machine learning, NLP, Power BI, Spring Boot, FastAPI, Node.js, React, PostgreSQL, MySQL, pgvector, ChromaDB, Neo4j, Azure, AWS S3, Docker, Git"/>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,spring,fastapi,nodejs,react,html,css,postgres,mysql,azure,aws,docker,git,github,vscode&perline=9" alt="Tool icons"/>
+</p>
+
+<br/>
+
+<a name="certs"></a>
+<img src="./assets/achievements.svg" width="100%" alt="Certifications: Microsoft Certified Azure Database Administrator Associate (DP-300), 100 Days of Code Python Pro Bootcamp. Leadership: NSS, Career Services UPES, SRIJAN"/>
+
+<br/>
+
+<a name="stats"></a>
+<img src="./assets/title-stats.svg" width="100%" alt="Live GitHub analytics"/>
+
+<p align="center">
+  <img height="185" src="https://github-readme-stats.vercel.app/api?username=therajaryan04&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&border_radius=18&bg_color=0B1020&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&ring_color=8B5CF6&border_color=232B55" alt="GitHub stats"/>
+  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=therajaryan04&layout=compact&langs_count=8&card_width=360&border_radius=18&bg_color=0B1020&title_color=A78BFA&text_color=CBD5E1&border_color=232B55" alt="Most used languages"/>
+</p>
+
+<p align="center">
+  <img width="96%" src="https://streak-stats.demolab.com/?user=therajaryan04&card_width=820&border_radius=18&background=0B1020&border=232B55&stroke=232B55&ring=8B5CF6&fire=22D3EE&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=94A3B8" alt="GitHub contribution streak"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/therajaryan04/therajaryan04/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/therajaryan04/therajaryan04/output/snake-light.svg"/>
+    <img width="96%" src="https://raw.githubusercontent.com/therajaryan04/therajaryan04/output/snake-light.svg" alt="Snake eating my contribution graph"/>
+  </picture>
+</p>
+
+<br/>
+
+<a name="connect"></a>
+<img src="./assets/title-connect.svg" width="100%" alt="Let's connect"/>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/raj-aryan-2227a6293"><img src="https://img.shields.io/badge/LinkedIn-raj--aryan--2227a6293-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn"/></a>
+  <a href="mailto:raj.aryan.6944@gmail.com"><img src="https://img.shields.io/badge/Email-raj.aryan.6944@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1020" alt="Email"/></a>
+  <a href="https://github.com/therajaryan04"><img src="https://img.shields.io/badge/GitHub-therajaryan04-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1020" alt="GitHub"/></a>
+</p>
+
+<p align="center">
+  <sub>🎯 Aiming for <b>Data Scientist / ML Engineer</b> roles: building intelligent, data-driven products that combine machine learning, analytics and solid backend engineering.</sub>
+</p>
+
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by"/>
