@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="420" viewBox="0 0 590 420" role="img" aria-label="AI-Based Internship Recommendation and Resume Analytics System">
+  <style>
+    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+    .dash{stroke-dasharray:5 6;animation:flow 1s linear infinite}
+    @keyframes flow{from{stroke-dashoffset:22}to{stroke-dashoffset:0}}
+    .scan{animation:scan 2.6s ease-in-out infinite}
+    @keyframes scan{0%,100%{transform:translateY(0);opacity:.15}50%{transform:translateY(52px);opacity:.9}}
+    .hit{animation:hit 2.6s ease-in-out infinite}
+    @keyframes hit{0%,40%,100%{fill-opacity:.25}55%,75%{fill-opacity:1}}
+    .orb{animation:drift 10s ease-in-out infinite}
+    @keyframes drift{50%{transform:translate(-30px,25px)}}
+    .chip text{font-size:14px;font-weight:600}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1330"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F472B6"/><stop offset=".5" stop-color="#232B55"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <linearGradient id="title" x1="28" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop offset="0" stop-color="#F9A8D4"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#67E8F9"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;372 0;0 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="orb"><stop offset="0" stop-color="#EC4899" stop-opacity=".22"/><stop offset="1" stop-color="#EC4899" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="588" height="418" rx="20"/></clipPath>
+    <clipPath id="docA"><rect x="440" y="40" width="40" height="60" rx="6"/></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="588" height="418" rx="20" fill="url(#bg)"/>
+  <g clip-path="url(#clip)"><circle class="orb" cx="520" cy="60" r="200" fill="url(#orb)"/></g>
+  <rect x="1" y="1" width="588" height="418" rx="20" fill="none" stroke="url(#frame)" stroke-width="1.5"/>
+
+  <!-- resume <-> job matching graphic -->
+  <g>
+    <path class="dash" d="M460 40C470 14 538 14 548 40" fill="none" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="440" y="40" width="40" height="60" rx="6" fill="#1A1440" stroke="#A78BFA" stroke-width="1.5"/>
+    <g fill="#A78BFA">
+      <rect x="447" y="50" width="26" height="4" rx="2" fill-opacity=".8"/>
+      <rect class="hit" x="447" y="60" width="20" height="4" rx="2"/>
+      <rect x="447" y="70" width="24" height="4" rx="2" fill-opacity=".4"/>
+      <rect class="hit" x="447" y="80" width="16" height="4" rx="2" style="animation-delay:.3s"/>
+    </g>
+    <g clip-path="url(#docA)"><rect class="scan" x="440" y="42" width="40" height="3" fill="#F472B6"/></g>
+    <rect x="528" y="40" width="40" height="60" rx="6" fill="#0B1E2E" stroke="#22D3EE" stroke-width="1.5"/>
+    <g fill="#22D3EE">
+      <rect x="535" y="50" width="26" height="4" rx="2" fill-opacity=".8"/>
+      <rect class="hit" x="535" y="60" width="22" height="4" rx="2"/>
+      <rect x="535" y="70" width="18" height="4" rx="2" fill-opacity=".4"/>
+      <rect class="hit" x="535" y="80" width="24" height="4" rx="2" style="animation-delay:.3s"/>
+    </g>
+    <text x="504" y="76" class="m" font-size="12" fill="#F9A8D4" text-anchor="middle">cos θ</text>
+    <text x="460" y="118" class="m" font-size="11" fill="#64748B" text-anchor="middle">resume</text>
+    <text x="548" y="118" class="m" font-size="11" fill="#64748B" text-anchor="middle">role</text>
+  </g>
+
+  <g class="s">
+    <rect x="28" y="28" width="258" height="30" rx="15" fill="#34D399" fill-opacity=".1" stroke="#34D399" stroke-opacity=".45"/>
+    <path d="M41 43l4 4 8-9" fill="none" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="48" font-size="12.5" font-weight="700" fill="#6EE7B7" letter-spacing=".6">COMPLETED  ·  AUG – SEP 2025</text>
+    <text x="26" y="110" font-size="29" font-weight="800" letter-spacing="-.5" fill="url(#title)">Internship Recommender</text>
+    <text x="28" y="146" font-size="17" fill="#94A3B8">AI resume analytics &amp; internship matching system</text>
+    <g font-size="16.5" fill="#CBD5E1">
+      <rect x="28" y="182" width="10" height="10" rx="2.5" fill="#F472B6"/><text x="48" y="192">Analysed <tspan font-weight="700" fill="#F1F5F9">500+</tspan> resumes with Word2Vec + cosine similarity</text>
+      <rect x="28" y="214" width="10" height="10" rx="2.5" fill="#8B5CF6"/><text x="48" y="224">Ranks resumes against job descriptions with NLP</text>
+      <rect x="28" y="246" width="10" height="10" rx="2.5" fill="#22D3EE"/><text x="48" y="256">Skill-gap detection with learning-video suggestions</text>
+      <rect x="28" y="278" width="10" height="10" rx="2.5" fill="#34D399"/><text x="48" y="288">Spring Boot + FastAPI microservices, AWS S3 storage</text>
+    </g>
+    <g class="chip" text-anchor="middle">
+      <rect x="28" y="318" width="74" height="32" rx="9" fill="#3776AB" fill-opacity=".22" stroke="#3776AB"/><text x="65" y="339" fill="#93C5FD">Python</text>
+      <rect x="110" y="318" width="90" height="32" rx="9" fill="#F472B6" fill-opacity=".14" stroke="#F472B6"/><text x="155" y="339" fill="#F9A8D4">Word2Vec</text>
+      <rect x="208" y="318" width="82" height="32" rx="9" fill="#009688" fill-opacity=".22" stroke="#14B8A6"/><text x="249" y="339" fill="#5EEAD4">FastAPI</text>
+      <rect x="298" y="318" width="112" height="32" rx="9" fill="#6DB33F" fill-opacity=".16" stroke="#6DB33F"/><text x="354" y="339" fill="#BEF264">Spring Boot</text>
+      <rect x="418" y="318" width="66" height="32" rx="9" fill="#22D3EE" fill-opacity=".14" stroke="#22D3EE"/><text x="451" y="339" fill="#67E8F9">React</text>
+      <rect x="492" y="318" width="70" height="32" rx="9" fill="#FF9900" fill-opacity=".14" stroke="#FF9900"/><text x="527" y="339" fill="#FDBA74">AWS S3</text>
+    </g>
+    <line x1="28" y1="372" x2="562" y2="372" stroke="#232B55"/>
+    <text x="28" y="398" class="m" font-size="13.5" fill="#94A3B8">semantic matching · skill gaps · one-click apply</text>
+  </g>
+</svg>
