@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Certifications and leadership">
+  <style>
+    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+    .sweep{stroke-dasharray:90 1400;animation:sweep 4s linear infinite}
+    @keyframes sweep{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+    .rot{transform-box:fill-box;transform-origin:center;animation:rot 8s linear infinite}
+    @keyframes rot{to{transform:rotate(360deg)}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+    @keyframes ring{from{transform:scale(.5);opacity:.7}to{transform:scale(2.3);opacity:0}}
+    .in{animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    .shine{animation:shine 3.5s ease-in-out infinite}
+    @keyframes shine{0%,60%{transform:translateX(-80px)}100%{transform:translateX(80px)}}
+  </style>
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="hl" x1="590" y1="0" x2="1196" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".7"/><stop offset=".6" stop-color="#06B6D4" stop-opacity=".35"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1330"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+    <linearGradient id="f1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#232B55"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="f2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F472B6"/><stop offset=".5" stop-color="#232B55"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0EA5E9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F472B6"/><stop offset="1" stop-color="#FBBF24"/></linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="rail" x1="0" y1="140" x2="0" y2="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F472B6"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+    <clipPath id="c1"><circle cx="66" cy="178" r="30"/></clipPath>
+    <clipPath id="c2"><circle cx="66" cy="328" r="30"/></clipPath>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#6D28D9" flood-opacity=".25"/></filter>
+  </defs>
+
+  <!-- section heading -->
+  <text x="4" y="40" class="m" font-size="20" font-weight="700" fill="#8B5CF6">05</text>
+  <text x="34" y="40" class="m" font-size="20" fill="#06B6D4">/</text>
+  <text x="58" y="42" class="s" font-size="31" font-weight="800" fill="url(#hg)">Certifications &amp; Leadership</text>
+  <line x1="590" y1="31" x2="1196" y2="31" stroke="url(#hl)" stroke-width="2"/>
+  <line class="sweep" x1="590" y1="31" x2="1196" y2="31" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- ===== certifications card ===== -->
+  <g class="in">
+    <g filter="url(#sh)"><rect x="2" y="76" width="586" height="388" rx="22" fill="url(#bg)"/></g>
+    <rect x="2" y="76" width="586" height="388" rx="22" fill="none" stroke="url(#f1)" stroke-width="1.5"/>
+    <text x="30" y="116" class="m" font-size="14" font-weight="700" fill="#67E8F9" letter-spacing="2.5">CERTIFICATIONS</text>
+
+    <!-- medal 1 -->
+    <path d="M52 200l-10 34 14-6 8 12 6-30zM80 200l10 34-14-6-8 12-6-30z" fill="#0EA5E9" fill-opacity=".7"/>
+    <circle cx="66" cy="178" r="30" fill="url(#m1)"/>
+    <circle class="rot" cx="66" cy="178" r="36" fill="none" stroke="#22D3EE" stroke-width="2" stroke-dasharray="4 7"/>
+    <path d="M66 162l4.7 9.6 10.6 1.5-7.7 7.5 1.8 10.5-9.4-5-9.4 5 1.8-10.5-7.7-7.5 10.6-1.5z" fill="#FFFFFF"/>
+    <g clip-path="url(#c1)"><rect class="shine" x="36" y="140" width="40" height="80" fill="url(#gl)" transform="rotate(20 66 178)"/></g>
+    <text x="124" y="160" class="s" font-size="20" font-weight="700" fill="#F1F5F9">Azure Database Administrator</text>
+    <text x="124" y="186" class="s" font-size="20" font-weight="700" fill="#22D3EE">Associate  ·  DP-300</text>
+    <text x="124" y="210" class="s" font-size="15" fill="#94A3B8">Microsoft Certified</text>
+    <text x="124" y="236" class="s" font-size="15.5" fill="#CBD5E1">Deploy, secure, monitor &amp; optimise Azure SQL</text>
+
+    <line x1="30" y1="268" x2="560" y2="268" stroke="#1C2347"/>
+
+    <!-- medal 2 -->
+    <path d="M52 350l-10 34 14-6 8 12 6-30zM80 350l10 34-14-6-8 12-6-30z" fill="#F472B6" fill-opacity=".7"/>
+    <circle cx="66" cy="328" r="30" fill="url(#m2)"/>
+    <circle class="rot" cx="66" cy="328" r="36" fill="none" stroke="#F472B6" stroke-width="2" stroke-dasharray="4 7" style="animation-direction:reverse"/>
+    <text x="66" y="335" class="s" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">100</text>
+    <g clip-path="url(#c2)"><rect class="shine" x="36" y="290" width="40" height="80" fill="url(#gl)" transform="rotate(20 66 328)" style="animation-delay:1.2s"/></g>
+    <text x="124" y="310" class="s" font-size="20" font-weight="700" fill="#F1F5F9">100 Days of Code:</text>
+    <text x="124" y="336" class="s" font-size="20" font-weight="700" fill="#F9A8D4">The Complete Python Pro Bootcamp</text>
+    <text x="124" y="360" class="s" font-size="15" fill="#94A3B8">Udemy</text>
+    <text x="124" y="386" class="s" font-size="15.5" fill="#CBD5E1">100 projects · OOP · automation · APIs · Flask · Pandas</text>
+  </g>
+
+  <!-- ===== leadership card ===== -->
+  <g class="in" style="animation-delay:.25s">
+    <g filter="url(#sh)"><rect x="612" y="76" width="586" height="388" rx="22" fill="url(#bg)"/></g>
+    <rect x="612" y="76" width="586" height="388" rx="22" fill="none" stroke="url(#f2)" stroke-width="1.5"/>
+    <text x="640" y="116" class="m" font-size="14" font-weight="700" fill="#F9A8D4" letter-spacing="2.5">LEADERSHIP</text>
+    <line x1="650" y1="152" x2="650" y2="372" stroke="url(#rail)" stroke-width="2.5" stroke-opacity=".7"/>
+
+    <circle class="ring" cx="650" cy="152" r="9" fill="#F472B6"/>
+    <circle cx="650" cy="152" r="7.5" fill="#0B1020" stroke="#F472B6" stroke-width="3.5"/>
+    <text x="676" y="158" class="s" font-size="18.5" font-weight="700" fill="#F1F5F9">Sub-Executive, Resource Mobilization</text>
+    <text x="676" y="184" class="s" font-size="15.5" fill="#F9A8D4">National Service Scheme (NSS), UPES</text>
+    <text x="676" y="208" class="m" font-size="13" fill="#94A3B8">Sep 2025 – Present</text>
+
+    <circle class="ring" cx="650" cy="262" r="9" fill="#A78BFA" style="animation-delay:-.8s"/>
+    <circle cx="650" cy="262" r="7.5" fill="#0B1020" stroke="#A78BFA" stroke-width="3.5"/>
+    <text x="676" y="268" class="s" font-size="18.5" font-weight="700" fill="#F1F5F9">Jr. Student Placement Representative</text>
+    <text x="676" y="294" class="s" font-size="15.5" fill="#C4B5FD">Career Services Department, UPES</text>
+    <text x="676" y="318" class="m" font-size="13" fill="#94A3B8">Oct 2024 – Present</text>
+
+    <circle class="ring" cx="650" cy="372" r="9" fill="#34D399" style="animation-delay:-1.6s"/>
+    <circle cx="650" cy="372" r="7.5" fill="#0B1020" stroke="#34D399" stroke-width="3.5"/>
+    <text x="676" y="378" class="s" font-size="18.5" font-weight="700" fill="#F1F5F9">Changemaker, SRIJAN Social Internship</text>
+    <text x="676" y="404" class="s" font-size="15.5" fill="#6EE7B7">Engaged <tspan font-weight="700" fill="#F1F5F9">100+</tspan> students · partnered with NGOs</text>
+    <text x="676" y="428" class="m" font-size="13" fill="#94A3B8">Oct 2023 – Apr 2024</text>
+  </g>
+</svg>
