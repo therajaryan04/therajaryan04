@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="738" viewBox="0 0 1200 738" role="img" aria-label="Tech stack: languages, generative AI, data and machine learning, backend and web, databases, cloud and tools">
+  <style>
+    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+    .row text:not(.s):not(.m){font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif;font-size:16px;font-weight:600;text-anchor:middle}
+    .sweep{stroke-dasharray:90 1400;animation:sweep 4s linear infinite}
+    @keyframes sweep{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+    .row{animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .tile{animation:pulse 3s ease-in-out infinite}
+    @keyframes pulse{50%{fill-opacity:.55}}
+    .orb{animation:drift 12s ease-in-out infinite}
+    @keyframes drift{50%{transform:translate(-50px,40px)}}
+  </style>
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="hl" x1="270" y1="0" x2="1196" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".7"/><stop offset=".6" stop-color="#06B6D4" stop-opacity=".35"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1330"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".5" stop-color="#232B55"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <radialGradient id="orb"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".22"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect x="2" y="76" width="1196" height="658" rx="22"/></clipPath>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#6D28D9" flood-opacity=".25"/></filter>
+  </defs>
+
+  <text x="4" y="40" class="m" font-size="20" font-weight="700" fill="#8B5CF6">04</text>
+  <text x="34" y="40" class="m" font-size="20" fill="#06B6D4">/</text>
+  <text x="58" y="42" class="s" font-size="31" font-weight="800" fill="url(#hg)">Tech Stack</text>
+  <line x1="270" y1="31" x2="1196" y2="31" stroke="url(#hl)" stroke-width="2"/>
+  <line class="sweep" x1="270" y1="31" x2="1196" y2="31" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+
+  <g filter="url(#sh)"><rect x="2" y="76" width="1196" height="658" rx="22" fill="url(#bg)"/></g>
+  <g clip-path="url(#clip)"><circle class="orb" cx="1050" cy="160" r="320" fill="url(#orb)"/></g>
+  <rect x="2" y="76" width="1196" height="658" rx="22" fill="none" stroke="url(#frame)" stroke-width="1.5" stroke-opacity=".8"/>
+  <line x1="330" y1="96" x2="330" y2="714" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.00s">
+    <rect class="tile" x="30" y="114" width="52" height="52" rx="14" fill="#8B5CF6" style="animation-delay:-0.0s"/>
+    <path d="M50 132.0l-7 8 7 8M62 132.0l7 8-7 8M58.5 131.0l-5 18" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="100" y="137" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Languages</text>
+    <text x="100" y="160" class="m" font-size="13" fill="#64748B">5 languages</text>
+    <rect x="360" y="122" width="90" height="36" rx="10" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/><text x="405" y="146" fill="#C4B5FD">Python</text>
+    <rect x="460" y="122" width="64" height="36" rx="10" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/><text x="492" y="146" fill="#C4B5FD">Java</text>
+    <rect x="534" y="122" width="61" height="36" rx="10" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/><text x="565" y="146" fill="#C4B5FD">SQL</text>
+    <rect x="605" y="122" width="38" height="36" rx="10" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/><text x="624" y="146" fill="#C4B5FD">C</text>
+    <rect x="653" y="122" width="117" height="36" rx="10" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/><text x="712" y="146" fill="#C4B5FD">JavaScript</text>
+  </g>
+  <line x1="30" y1="184" x2="1170" y2="184" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.12s">
+    <rect class="tile" x="30" y="217" width="52" height="52" rx="14" fill="#F472B6" style="animation-delay:-0.5s"/>
+    <path d="M56 230.0l3.5 9.5 9.5 3.5-9.5 3.5-3.5 9.5-3.5-9.5-9.5-3.5 9.5-3.5z" fill="#fff"/>
+    <text x="100" y="240" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Generative AI &amp; LLMs</text>
+    <text x="100" y="263" class="m" font-size="13" fill="#64748B">agents · retrieval</text>
+    <rect x="360" y="202" width="64" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="392" y="226" fill="#F9A8D4">RAG</text>
+    <rect x="434" y="202" width="125" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="496" y="226" fill="#F9A8D4">Graph-RAG</text>
+    <rect x="569" y="202" width="125" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="631" y="226" fill="#F9A8D4">LangGraph</text>
+    <rect x="704" y="202" width="214" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="811" y="226" fill="#F9A8D4">Multi-Agent Systems</text>
+    <rect x="928" y="202" width="169" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="1012" y="226" fill="#F9A8D4">LLM Integration</text>
+    <rect x="360" y="248" width="89" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="404" y="272" fill="#F9A8D4">Ollama</text>
+    <rect x="459" y="248" width="207" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="562" y="272" fill="#F9A8D4">Prompt Engineering</text>
+    <rect x="675" y="248" width="152" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="751" y="272" fill="#F9A8D4">Vector Search</text>
+  </g>
+  <line x1="30" y1="302" x2="1170" y2="302" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.24s">
+    <rect class="tile" x="30" y="335" width="52" height="52" rx="14" fill="#22D3EE" style="animation-delay:-1.0s"/>
+    <g fill="#fff"><rect x="46" y="362.0" width="5" height="10" rx="1.5"/><rect x="53.5" y="356.0" width="5" height="16" rx="1.5"/><rect x="61" y="350.0" width="5" height="22" rx="1.5"/></g>
+    <text x="100" y="358" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Data &amp; ML</text>
+    <text x="100" y="381" class="m" font-size="13" fill="#64748B">analysis · modelling</text>
+    <rect x="360" y="320" width="186" height="36" rx="10" fill="#22D3EE" fill-opacity=".12" stroke="#22D3EE" stroke-opacity=".55"/><text x="453" y="344" fill="#67E8F9">Machine Learning</text>
+    <rect x="556" y="320" width="172" height="36" rx="10" fill="#22D3EE" fill-opacity=".12" stroke="#22D3EE" stroke-opacity=".55"/><text x="642" y="344" fill="#67E8F9">NLP (Word2Vec)</text>
+    <rect x="738" y="320" width="260" height="36" rx="10" fill="#22D3EE" fill-opacity=".12" stroke="#22D3EE" stroke-opacity=".55"/><text x="868" y="344" fill="#67E8F9">Exploratory Data Analysis</text>
+    <rect x="360" y="366" width="186" height="36" rx="10" fill="#22D3EE" fill-opacity=".12" stroke="#22D3EE" stroke-opacity=".55"/><text x="453" y="390" fill="#67E8F9">Sales Forecasting</text>
+    <rect x="556" y="366" width="106" height="36" rx="10" fill="#22D3EE" fill-opacity=".12" stroke="#22D3EE" stroke-opacity=".55"/><text x="609" y="390" fill="#67E8F9">Power BI</text>
+    <rect x="672" y="366" width="106" height="36" rx="10" fill="#22D3EE" fill-opacity=".12" stroke="#22D3EE" stroke-opacity=".55"/><text x="725" y="390" fill="#67E8F9">MS Excel</text>
+    <rect x="788" y="366" width="163" height="36" rx="10" fill="#22D3EE" fill-opacity=".12" stroke="#22D3EE" stroke-opacity=".55"/><text x="869" y="390" fill="#67E8F9">Data Modelling</text>
+  </g>
+  <line x1="30" y1="420" x2="1170" y2="420" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.36s">
+    <rect class="tile" x="30" y="453" width="52" height="52" rx="14" fill="#34D399" style="animation-delay:-1.5s"/>
+    <g fill="none" stroke="#fff" stroke-width="2.4"><rect x="45" y="468.0" width="22" height="9" rx="2.5"/><rect x="45" y="481.0" width="22" height="9" rx="2.5"/></g>
+    <text x="100" y="476" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Backend &amp; Web</text>
+    <text x="100" y="499" class="m" font-size="13" fill="#64748B">APIs · services · UI</text>
+    <rect x="360" y="438" width="133" height="36" rx="10" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".55"/><text x="426" y="462" fill="#6EE7B7">Spring Boot</text>
+    <rect x="503" y="438" width="94" height="36" rx="10" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".55"/><text x="550" y="462" fill="#6EE7B7">FastAPI</text>
+    <rect x="607" y="438" width="117" height="36" rx="10" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".55"/><text x="665" y="462" fill="#6EE7B7">REST APIs</text>
+    <rect x="734" y="438" width="150" height="36" rx="10" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".55"/><text x="809" y="462" fill="#6EE7B7">Microservices</text>
+    <rect x="893" y="438" width="109" height="36" rx="10" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".55"/><text x="948" y="462" fill="#6EE7B7">JWT Auth</text>
+    <rect x="1012" y="438" width="94" height="36" rx="10" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".55"/><text x="1059" y="462" fill="#6EE7B7">Node.js</text>
+    <rect x="360" y="484" width="98" height="36" rx="10" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".55"/><text x="409" y="508" fill="#6EE7B7">React.js</text>
+    <rect x="468" y="484" width="76" height="36" rx="10" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".55"/><text x="506" y="508" fill="#6EE7B7">HTML</text>
+    <rect x="555" y="484" width="60" height="36" rx="10" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".55"/><text x="585" y="508" fill="#6EE7B7">CSS</text>
+  </g>
+  <line x1="30" y1="538" x2="1170" y2="538" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.48s">
+    <rect class="tile" x="30" y="556" width="52" height="52" rx="14" fill="#3B82F6" style="animation-delay:-2.0s"/>
+    <g fill="none" stroke="#fff" stroke-width="2.4"><ellipse cx="56" cy="574.0" rx="10" ry="4"/><path d="M46 574.0v14c0 2.2 4.5 4 10 4s10-1.8 10-4v-14M46 581.0c0 2.2 4.5 4 10 4s10-1.8 10-4"/></g>
+    <text x="100" y="579" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Databases</text>
+    <text x="100" y="602" class="m" font-size="13" fill="#64748B">relational · vector · graph</text>
+    <rect x="360" y="564" width="131" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="426" y="588" fill="#93C5FD">PostgreSQL</text>
+    <rect x="501" y="564" width="88" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="545" y="588" fill="#93C5FD">MySQL</text>
+    <rect x="599" y="564" width="106" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="652" y="588" fill="#93C5FD">pgvector</text>
+    <rect x="715" y="564" width="121" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="776" y="588" fill="#93C5FD">ChromaDB</text>
+    <rect x="846" y="564" width="78" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="885" y="588" fill="#93C5FD">Neo4j</text>
+  </g>
+  <line x1="30" y1="626" x2="1170" y2="626" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.60s">
+    <rect class="tile" x="30" y="644" width="52" height="52" rx="14" fill="#FBBF24" style="animation-delay:-2.5s"/>
+    <path d="M48 677.0h14a6 6 0 0 0 0-12 8.5 8.5 0 0 0-16.4-1.8A6 6 0 0 0 48 677.0z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>
+    <text x="100" y="667" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Cloud &amp; Tools</text>
+    <text x="100" y="690" class="m" font-size="13" fill="#64748B">ship · deploy · collaborate</text>
+    <rect x="360" y="652" width="168" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="444" y="676" fill="#FCD34D">Microsoft Azure</text>
+    <rect x="538" y="652" width="95" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="586" y="676" fill="#FCD34D">AWS S3</text>
+    <rect x="643" y="652" width="89" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="688" y="676" fill="#FCD34D">Docker</text>
+    <rect x="742" y="652" width="52" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="768" y="676" fill="#FCD34D">Git</text>
+    <rect x="804" y="652" width="89" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="849" y="676" fill="#FCD34D">GitHub</text>
+    <rect x="903" y="652" width="101" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="953" y="676" fill="#FCD34D">VS Code</text>
+  </g>
+</svg>
