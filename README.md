@@ -12,7 +12,6 @@
 <p>
   <a href="https://www.linkedin.com/in/raj-aryan-2227a6293"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn"/></a>
   <a href="mailto:raj.aryan.6944@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-06B6D4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1020" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Azure-DP--300_Certified-0EA5E9?style=for-the-badge&labelColor=0B1020" alt="Microsoft Certified: Azure DP-300"/>
   <img src="https://komarev.com/ghpvc/?username=therajaryan04&label=Profile%20Views&color=EC4899&style=for-the-badge" alt="Profile views"/>
 </p>
 
