@@ -127,4 +127,4 @@
   <sub>🎯 Aiming for <b>Data Scientist / ML Engineer</b> roles: building intelligent, data-driven products that combine machine learning, analytics and solid backend engineering.</sub>
 </p>
 
-<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by"/>
+<img src="./assets/footer.svg" width="100%" alt="That's All!"/>
